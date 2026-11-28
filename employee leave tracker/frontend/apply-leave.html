@@ -1,0 +1,205 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply for Leave - Employee Leave Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📅</text></svg>">
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- Sidebar -->
+    <aside class="app-sidebar">
+      <div class="sidebar-header">
+        <div class="logo-badge">LT</div>
+        <div>
+          <div class="logo-text">Employee Leave Tracker</div>
+          <span class="logo-sub">Employee Portal</span>
+        </div>
+      </div>
+
+      <div class="sidebar-content">
+        <div>
+          <div class="nav-group-title">Main Navigation</div>
+          <ul class="nav-list">
+            <li>
+              <a href="dashboard.html" class="nav-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                <span>Dashboard Overview</span>
+              </a>
+            </li>
+            <li>
+              <a href="apply-leave.html" class="nav-link active">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                <span>Apply for Leave</span>
+              </a>
+            </li>
+            <li>
+              <a href="leave-history.html" class="nav-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                <span>My Leave Requests</span>
+              </a>
+            </li>
+            <li>
+              <a href="calendar.html" class="nav-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <span>Holiday Calendar</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="nav-group-title">Account & Security</div>
+          <ul class="nav-list">
+            <li>
+              <a href="#" class="nav-link change-password-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <span>Change Password</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="nav-link logout-btn" style="color: #f87171;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+                <span>Sign Out</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="user-profile-widget">
+          <div class="user-avatar" id="sidebarUserAvatar">U</div>
+          <div class="user-info-text">
+            <div class="user-name" id="sidebarUserName">Employee User</div>
+            <div class="user-meta" id="sidebarUserRole">Loading...</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="app-main">
+      <header class="app-topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-sidebar-toggle" style="display: none;" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div>
+            <h1 class="page-title">Submit Leave Application</h1>
+            <div style="font-size: 0.75rem; color: var(--text-muted);">Request time off across all 11 company leave categories</div>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <button class="icon-btn theme-toggle-btn" aria-label="Toggle Theme"></button>
+          <button class="icon-btn notif-btn" aria-label="Notifications">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            <span class="notif-badge-dot" style="display: none;"></span>
+          </button>
+        </div>
+      </header>
+
+      <div class="content-body" style="max-width: 900px;">
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+              Leave Application Form
+            </h2>
+          </div>
+          <div class="card-body">
+            <form id="applyLeaveForm">
+              <!-- Employee Info Row -->
+              <div class="form-row" style="margin-bottom: 1.5rem; background: var(--bg-app); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+                <div class="form-group" style="margin-bottom: 0;">
+                  <label class="form-label">Employee Name</label>
+                  <input type="text" id="applyEmpName" class="form-control" readonly style="background: transparent; font-weight: 600;">
+                </div>
+                <div class="form-group" style="margin-bottom: 0;">
+                  <label class="form-label">Employee ID</label>
+                  <input type="text" id="applyEmpId" class="form-control" readonly style="background: transparent; font-family: var(--font-mono); font-weight: 600;">
+                </div>
+                <div class="form-group" style="margin-bottom: 0;">
+                  <label class="form-label">Department</label>
+                  <input type="text" id="applyEmpDept" class="form-control" readonly style="background: transparent; font-weight: 600;">
+                </div>
+              </div>
+
+              <!-- Leave Category Dropdown -->
+              <div class="form-group">
+                <label for="leaveTypeSelect" class="form-label required">Select Leave Category (11 Types Available)</label>
+                <select id="leaveTypeSelect" class="form-control" required style="font-weight: 600;">
+                  <option value="">Loading leave categories...</option>
+                </select>
+                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; margin-top: 0.5rem; font-size: 0.8rem;">
+                  <span id="selectedBalanceInfo" style="font-weight: 700; color: var(--primary);">Select a category to view policy & balance.</span>
+                  <span id="maxConsecutiveInfo" style="color: var(--text-muted);"></span>
+                </div>
+              </div>
+
+              <!-- Date Selection -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="startDate" class="form-label required">Start Date</label>
+                  <input type="date" id="startDate" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="endDate" class="form-label required">End Date</label>
+                  <input type="date" id="endDate" class="form-control" required>
+                </div>
+              </div>
+
+              <!-- Half Day Toggle -->
+              <div class="form-group" style="background: var(--bg-app); border: 1px solid var(--border-color); padding: 1rem; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: space-between;">
+                <div>
+                  <label for="isHalfDay" style="font-weight: 700; font-size: 0.9rem; cursor: pointer; color: var(--text-main);">
+                    Half-Day Leave Option (0.5 Day)
+                  </label>
+                  <div class="form-hint" style="margin: 0;">Check this if you only need half a day off (morning or afternoon session).</div>
+                </div>
+                <input type="checkbox" id="isHalfDay" style="width: 20px; height: 20px; cursor: pointer;">
+              </div>
+
+              <!-- Calculated Days Banner -->
+              <div style="background: var(--primary-light); color: var(--primary); padding: 1rem 1.25rem; border-radius: var(--radius-md); margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+                <span style="font-size: 0.875rem; font-weight: 600;">Calculated Working Duration:</span>
+                <span id="calculatedDays" style="font-size: 1.05rem; font-weight: 700;">1 working day(s)</span>
+              </div>
+
+              <!-- Reason -->
+              <div class="form-group">
+                <label for="leaveReason" class="form-label required">Reason for Leave</label>
+                <textarea id="leaveReason" class="form-control" placeholder="Provide detailed justification for your leave request..." required></textarea>
+              </div>
+
+              <!-- Supporting Document Reference -->
+              <div class="form-group">
+                <label for="supportingDoc" class="form-label">Supporting Document Information (Optional)</label>
+                <input type="text" id="supportingDoc" class="form-control" placeholder="e.g. Medical certificate #MC-2026, Travel ticket, Course admit card">
+                <div class="form-hint">Reference document name, doctor's note ID, or ticket details if applicable.</div>
+              </div>
+
+              <!-- Actions -->
+              <div style="display: flex; gap: 1rem; justify-content: flex-end; margin-top: 2rem;">
+                <a href="dashboard.html" class="btn btn-secondary">Cancel</a>
+                <button type="submit" class="btn btn-primary" style="padding: 0.75rem 2rem;">
+                  Submit Leave Application
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/leave.js"></script>
+</body>
+</html>

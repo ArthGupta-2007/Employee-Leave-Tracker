@@ -1,0 +1,4 @@
+# employee_id|name|email|password_hash|department|designation|phone|joining_date|account_status
+EMP001|John Doe|john.doe@company.com|password123|Engineering|Senior Software Engineer|+1 (555) 234-5678|2023-01-15|Active
+EMP002|Jane Smith|jane.smith@company.com|password123|Marketing|Marketing Strategist|+1 (555) 987-6543|2023-08-20|Active
+EMP004|Prakash|Prakash@gmail.com|e050a19d19a6da259d8cd005e26ae543512c4feb8fc9adfae9ffe0f2f6549b1a|Engineering|snr||2026-01-01|Active

@@ -1,0 +1,2 @@
+# admin_id|username|password_hash|name|email
+1|admin|admin123|System Administrator|admin@company.com

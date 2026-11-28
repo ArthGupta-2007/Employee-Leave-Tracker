@@ -1,0 +1,12 @@
+# id|code|name|description|default_allowance|max_consecutive_days|eligibility|requires_approval
+1|CL|Casual Leave (CL)|Short-term leave for urgent personal affairs or unexpected events.|12|3|All|1
+2|SL|Sick Leave (SL)|Medical leave for illness, medical appointments, and recovery.|14|5|All|1
+3|EL|Earned Leave (EL)|Paid annual vacation days accrued through continuous active service.|15|15|All|1
+4|PL|Privilege Leave (PL)|Privilege time off for planned rest, wellness, and recreation.|14|10|Confirmed|1
+5|ML|Maternity Leave|Statutory paid leave for expectant mothers and childbirth care.|180|180|Female|1
+6|PL_PAT|Paternity Leave|Statutory leave for new fathers upon childbirth or infant adoption.|15|15|Male|1
+7|SPL|Special Leave|Discretionary leave granted for bereavement, weddings, or emergencies.|5|5|All|1
+8|CO|Compensatory Off (CO)|Compensatory rest credited for working on holidays or weekends.|5|2|All|1
+9|STL|Study Leave|Educational leave for professional certifications and research.|30|30|Confirmed|1
+10|HPL|Half-Pay Leave|Half-pay medical leave upon exhausting regular sick leave.|20|10|Confirmed|1
+11|LWP|Leave Without Pay (LWP)|Authorized unpaid leave when all paid entitlements are exhausted.|30|30|All|1

@@ -1,0 +1,9 @@
+# holiday_id|name|date|day_of_week|description
+1|New Year's Day|2026-01-01|Thursday|Global New Year celebration
+2|Republic Day|2026-01-26|Monday|National Constitution Day
+3|Holi Festival|2026-03-04|Wednesday|Spring festival of colors
+4|Good Friday|2026-04-03|Friday|Observance of Good Friday
+5|Independence Day|2026-08-15|Saturday|National Independence Day
+6|Mahatma Gandhi Jayanti|2026-10-02|Friday|Gandhi Jayanti national holiday
+7|Diwali (Deepavali)|2026-11-08|Sunday|Festival of Lights
+8|Christmas Day|2026-12-25|Friday|Annual Christmas Day

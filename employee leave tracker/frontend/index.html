@@ -1,0 +1,205 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Leave Tracker — Modern Employee Leave Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📅</text></svg>">
+  <style>
+    .landing-header {
+      padding: 1.25rem 3rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .hero-section {
+      padding: 5.5rem 2rem;
+      text-align: center;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.85rem;
+      background: var(--primary-light);
+      color: var(--primary);
+      border-radius: var(--radius-full);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1.5rem;
+    }
+    .hero-title {
+      font-size: 3.25rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+      color: var(--text-main);
+    }
+    .hero-title span {
+      background: linear-gradient(135deg, #4f46e5, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-lead {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 2.25rem;
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      padding: 4rem 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .feature-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+      transition: all var(--transition-normal);
+    }
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--primary);
+    }
+    .feature-icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-md);
+      background: var(--primary-light);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Header Navigation -->
+  <header class="landing-header">
+    <div style="display: flex; align-items: center; gap: 0.75rem;">
+      <div class="logo-badge">LT</div>
+      <div>
+        <div style="font-weight: 800; font-size: 1.25rem; letter-spacing: -0.02em;">Employee Leave Tracker</div>
+        <div style="font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; font-weight: 600;">Enterprise HRMS</div>
+      </div>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <button class="theme-toggle-btn icon-btn" aria-label="Toggle Theme"></button>
+      <a href="login.html#employee" class="btn btn-secondary">Employee Portal</a>
+      <a href="login.html#admin" class="btn btn-primary">Admin Sign In</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero-section">
+      <div class="hero-badge">
+        <span>⚡ Pure C++ & Plain Text File Architecture</span>
+      </div>
+      <h1 class="hero-title">
+        The Intelligent Way to Manage <span>Employee Leaves</span>
+      </h1>
+      <p class="hero-lead">
+        A high-performance Human Resource Management System engineered with a pure C++ REST server, zero external database dependencies (plain text file storage), and a premium SaaS interface.
+      </p>
+      <div class="hero-actions">
+        <a href="login.html" class="btn btn-primary" style="padding: 0.85rem 2rem; font-size: 1rem;">
+          Get Started Now
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="login.html#admin" class="btn btn-secondary" style="padding: 0.85rem 1.75rem; font-size: 1rem;">
+          Administrator Portal
+        </a>
+      </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon-box">🛡️</div>
+        <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem;">All 11 Leave Categories</h3>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">
+          Supports Casual, Sick, Earned, Privilege, Maternity, Paternity, Special, Comp-Off, Study, Half-Pay, and LWP with individual policy rules and quotas.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon-box">💾</div>
+        <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem;">Plain Text File Storage</h3>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">
+          Strictly NO external database (no SQL/SQLite/Mongo). All records are safely preserved in atomic, pipe-delimited text files in <code>data/</code>.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon-box">⚡</div>
+        <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem;">High-Speed C++ Backend</h3>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">
+          Native Winsock2 HTTP server built in C++ delivers sub-millisecond response times, token-based authentication, and instant balance calculations.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon-box">🌓</div>
+        <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem;">Full-Day & Half-Day Support</h3>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">
+          Smart date calculation automatically accounts for working days, validates against balances, and prevents overlapping leave applications.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon-box">📊</div>
+        <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem;">Executive Reports & CSV Export</h3>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">
+          Monthly application trends, department breakdown, and 1-click CSV report export for offline management reviews.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon-box">📅</div>
+        <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem;">Holiday & Leave Calendar</h3>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">
+          Interactive visual calendar tracking upcoming official holidays alongside employee approved and pending leaves.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer style="padding: 2.5rem; text-align: center; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.85rem;">
+    Employee Leave Tracker Enterprise &copy; 2026. Built with Pure Vanilla Frontend + C++ Text File Backend.
+  </footer>
+
+  <script src="js/api.js"></script>
+</body>
+</html>

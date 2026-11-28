@@ -1,0 +1,5 @@
+# leave_id|employee_id|leave_type_id|start_date|end_date|total_days|is_half_day|reason|supporting_doc|status|admin_remark|applied_at|decision_at
+1001|EMP001|1|2026-02-10|2026-02-11|2|0|Attending family wedding ceremony out of town|Wedding invite|Approved|Approved. Enjoy the celebration!|2026-02-01 10:15:00|2026-02-02 11:30:00
+1002|EMP001|2|2026-03-05|2026-03-05|0.5|1|Doctor dental checkup and prescription recovery||Pending||2026-03-01 09:20:00|
+1003|EMP002|3|2026-04-14|2026-04-17|4|0|Annual vacation trip with family|Flight tickets|Pending||2026-03-02 14:45:00|
+1004|EMP003|1|2026-02-18|2026-02-19|2|0|Personal home maintenance and repairs||Approved|Approved as per policy.|2026-02-12 08:30:00|2026-02-13 10:00:00

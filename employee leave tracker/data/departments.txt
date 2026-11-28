@@ -1,0 +1,7 @@
+# department_id|name|code|description
+1|Engineering|ENG|Software architecture, development and QA
+2|Marketing|MKT|Brand growth, campaigns, and communications
+3|Human Resources|HR|Talent acquisition, employee welfare and relations
+4|Finance|FIN|Corporate finance, accounting and payroll
+5|Sales|SLS|Client acquisition and revenue generation
+6|Operations|OPS|Facilities, logistics and infrastructure

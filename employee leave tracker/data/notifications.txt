@@ -1,0 +1,7 @@
+# notification_id|employee_id|title|message|type|created_at|is_read
+1|ALL|Welcome to Employee Leave Tracker|The 2026 annual leave policy and holiday calendar are now published.|info|2026-01-01 09:00:00|1
+2|EMP001|Leave Request Approved|Your Casual Leave request for Feb 10 - Feb 11 was Approved by Admin.|success|2026-02-02 11:30:00|0
+3|EMP003|Leave Request Approved|Your Casual Leave request for Feb 18 - Feb 19 was Approved by Admin.|success|2026-02-13 10:00:00|0
+4|EMP001|Leave Quotas Updated|Your annual leave allowances have been adjusted by Administrator.|info|2026-11-24 12:34:02|0
+5|EMP004|Welcome to Employee Leave Tracker|Your employee account has been created successfully.|success|2026-11-25 10:37:20|0
+6|EMP004|Leave Quotas Updated|Your annual leave allowances have been adjusted by Administrator.|info|2026-11-25 10:39:19|0
